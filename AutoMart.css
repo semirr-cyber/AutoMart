@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+}                           
+.wellcome{
+    color:gold;
+    font-size: 45px;
+}
+.h2on1{
+    color:white;
+    font-size: 30px;
+    
+
+}
+.h2on2{
+    color:goldenrod;
+    font-size: 30px;
+    background-color: black;
+}
+.futurebutton{
+    color:goldenrod;
+    font-size: 15px;
+    background-color: rgb(41, 25, 5);
+        border: 2px solid goldenrod;
+       
+    border-radius: 10px;
+}
+.hero{
+    background-image:linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('OIP.webp');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height: 500px;
+
+}
+.p{
+    color:white;
+    font-size: 20px;
+}
+.featured-cars{
+   background-color: black;
+
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+nav a:hover{
+    text-decoration: underline;
+    color: goldenrod;
+}
+.featuredcar{
+box-sizing: border-box;
+justify-content: space-between;
+
+}
