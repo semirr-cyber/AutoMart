@@ -94,19 +94,20 @@ box-sizing: border-box;
 
   
 }
-
-
-
-
+ 
 .parent{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: stretch;
     gap: 10px;
+    min-height: 450px;
+    padding: 30px;
+    box-sizing: border-box;
 }
 .leftdiv{
     flex: 1;
+    font-size: 30px;
      background: #171717;
     padding: 30px;
     color: rgb(185, 138, 6);
@@ -116,10 +117,10 @@ box-sizing: border-box;
 }
 
 .rightdiv{
-
+flex-direction: column;
     flex: 1;
     background:none;
-    padding: 20px;
+    padding: 15px;
     color: rgb(104, 80, 16);
     box-sizing: border-box;
     border-radius: 15px;
@@ -127,6 +128,7 @@ box-sizing: border-box;
 }
 
 .div2{
+
     border-radius: 15px;
     flex: 1;
     background: #171717;
@@ -138,7 +140,61 @@ box-sizing: border-box;
     border: 2px solid rgb(75, 56, 4);
 }
 .visIsVis{
-    color: rgb(255, 190, 12);
-    padding: 10px;
+    color: goldenrod;
+    margin-bottom: 15px;
+    font-size: 30px;
   
+}
+.leftdiv p,.div2 p, .div2 li{
+    color: rgb(204, 201, 192);
+    line-height: 1.6;
+}
+.hero-about{
+   background-image:linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('OIF.webp');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height: 500px;
+}
+
+.leftdiv,
+.div2 {
+    background: rgba(10, 10, 10, 0.40);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+    color: white;
+}
+/* AUTOMART FOOTER */
+
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 2px solid goldenrod;
+}
+
+footer p {
+    margin: 10px 0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+footer a {
+    color: goldenrod;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
 }
